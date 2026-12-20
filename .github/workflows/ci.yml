@@ -27,7 +27,7 @@ jobs:
         uses: erlef/setup-beam@v1
         with:
           elixir-version: '1.20.5'
-          otp-version: '29.1'
+          otp-version: '29.2'
 
       - name: mix-cache
         uses: actions/cache@v6
@@ -84,7 +84,7 @@ jobs:
         uses: erlef/setup-beam@v1
         with:
           elixir-version: '1.20.5'
-          otp-version: '29.1'
+          otp-version: '29.2'
 
       - name: mix-cache
         uses: actions/cache@v6
@@ -129,7 +129,7 @@ jobs:
           - elixir: '1.19.7'
             otp: '28.5'
           - elixir: '1.20.5'
-            otp: '29.1'
+            otp: '29.2'
 
     steps:
       - uses: actions/checkout@v7
